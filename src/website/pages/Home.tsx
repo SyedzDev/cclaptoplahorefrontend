@@ -66,15 +66,18 @@ export default function Home() {
             <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
               <Box sx={{ display: 'inline-flex', alignItems: 'center', gap: 1, px: 1.8, py: 0.6, borderRadius: 99, bgcolor: '#fff', border: `1px solid ${colors.border}`, boxShadow: '0 4px 14px rgba(15,40,84,.05)' }}>
                 <Box sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: '#0F2854', animation: 'pulse 2s infinite', '@keyframes pulse': { '0%': { boxShadow: '0 0 0 0 rgba(15,40,84,.35)' }, '70%': { boxShadow: '0 0 0 9px rgba(15,40,84,0)' }, '100%': { boxShadow: '0 0 0 0 rgba(15,40,84,0)' } } }} />
-                <Typography variant="caption" fontWeight={700} letterSpacing="0.14em">HAFEEZ CENTER · LAHORE</Typography>
+                <Typography variant="caption" fontWeight={700} letterSpacing="0.14em">NEW ARRIVAL</Typography>
               </Box>
             </motion.div>
 
-            <SplitHeading lines={['Premium laptops.', 'Tested & trusted.']} accent={['trusted']} sx={{ fontSize: { xs: '2.5rem', sm: '3.2rem', md: '3.55rem' }, my: 3 }} />
+            <SplitHeading lines={['Buy New & Used Laptops in Lahore, Pakistan at Best Prices']} accent={['best', 'prices']} sx={{ fontSize: { xs: '2rem', sm: '2.6rem', md: '2.9rem' }, my: 3 }} />
 
             <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.7 }}>
+              <Typography variant="h5" component="h2" fontWeight={700} sx={{ mb: 1.5 }}>
+                Find Your Perfect Laptop in Lahore
+              </Typography>
               <Typography color="text.secondary" sx={{ fontSize: '1.15rem', maxWidth: 500, mb: 4 }}>
-                New and used laptops from HP, Dell, Lenovo, Apple, ASUS and Acer. Every machine is tested before sale and comes with warranty.
+                Shop new and used laptops in Lahore at the best prices. Explore HP, Dell, Lenovo, Acer and Apple MacBook laptops at affordable rates.
               </Typography>
               <Box sx={{ display: 'flex', gap: 2, flexWrap: 'wrap' }}>
                 <Button component={Link} to="/laptops" size="large" endIcon={<ArrowIcon />}>Browse Laptops</Button>
